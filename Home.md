@@ -1,0 +1,19 @@
+##Download latest release
+
+The most easy way to use BlastViewer Tool consists in downloading an official release. It is made of a single Java binary archive file:
+
+    blastviewer-x.y.z.jar
+
+It is available from this Github page: check [Releases](https://github.com/pgdurand/BlastViewer/releases) tab and download the latest release.
+
+We invite all users to start working with that "jar" file, as explained in the next section. 
+
+*Notice for developers:* this unique JAR file is absolutely not intended to be embedded within any other applications since it contains all the dependencies (third-party libraries) into a single large file. So, if you want to include BlastViewer into some other softwares, start from its source code (git clone).
+
+###Start the graphical interface
+
+After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
+
+    java -jar blastviewer-x.y.z.jar
+
+Windows, Mac OSX systems: you can also double click on the "jar" file to start the software.
