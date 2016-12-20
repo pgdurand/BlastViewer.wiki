@@ -10,6 +10,14 @@ We invite all users to start working with that "jar" file, as explained in the n
 
 *Notice for developers:* this unique JAR file is absolutely not intended to be embedded within any other applications since it contains all the dependencies (third-party libraries) into a single large file. So, if you want to include BlastViewer into some other softwares, start from its source code (git clone).
 
+##Requirements
+
+Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.7 (or above) from Oracle. 
+
+As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windows systems.
+
+*Not tested with any other JVM providers but Oracle... so there is no guarantee that the software will work as expected if not using Oracle's JVM.*
+
 ###Start the graphical interface
 
 After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
