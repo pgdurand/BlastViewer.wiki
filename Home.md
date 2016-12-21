@@ -2,7 +2,7 @@
 
 The most easy way to use BlastViewer Tool consists in downloading an official release. It is made of a single Java binary archive file:
 
-    blastviewer-x.y.z.jar
+    blastviewer-x.y.z.jar  (with 'x.y.z' being a release number, e.g. 5.0.0)
 
 It is available from this Github page: check [Releases](https://github.com/pgdurand/BlastViewer/releases) tab and download the latest release.
 
@@ -22,11 +22,11 @@ As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windo
 
 After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
 
-    java -jar blastviewer-x.y.z.jar
+    java -jar blastviewer-5.0.0.jar
 
 Windows, Mac OSX systems: you can also double click on the "jar" file to start the software.
 
-##What is an XML BLAST result file?
+##What is a BLAST XML result file?
 
 BlastViewer is capable of reading legacy NCBI XML file. This is the result file you can create when using the following argument of BLAST+:
 
@@ -39,3 +39,11 @@ For those of you that are still using the legacy BLAST (_i.e. blastall_), use th
 And for those of you that are using [PLAST](http://plast.inria.fr/), use this argument:
 
     -m 4
+
+##Memory (RAM) issues
+
+BLAST XML file can be very huge. So, you could have to request the Java Virtual Machine to play with more memory using well known JVM arguments: -Xmx and -Xms.
+
+For instance, the following command starts BlastViewer with 256Mb of memory and will allow the process to use up to 2G of memory:
+
+    java -Xms256m -Xmx2G -jar blastviewer-5.0.0.jar
