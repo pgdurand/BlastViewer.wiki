@@ -40,6 +40,10 @@ And for those of you that are using [PLAST](http://plast.inria.fr/), use this ar
 
     -m 4
 
+##BLAST XML result file samples
+
+You can find sample BLAST XML files in the BlastViewer project, [here](https://github.com/pgdurand/BlastViewer/tree/master/data). Use them to check your installation of BlastViewer.
+
 ##Memory (RAM) issues
 
 BLAST XML file can be very huge. So, you could have to request the Java Virtual Machine to play with more memory using well known JVM arguments: -Xmx and -Xms.
