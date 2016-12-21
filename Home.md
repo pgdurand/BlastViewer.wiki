@@ -18,10 +18,24 @@ As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windo
 
 *Not tested with any other JVM providers but Oracle... so there is no guarantee that the software will work as expected if not using Oracle's JVM.*
 
-###Start the graphical interface
+##Start the graphical interface
 
 After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
 
     java -jar blastviewer-x.y.z.jar
 
 Windows, Mac OSX systems: you can also double click on the "jar" file to start the software.
+
+##What is an XML BLAST result file?
+
+BlastViewer is capable of reading legacy NCBI XML file. This is the result file you can create when using the following argument of BLAST+:
+
+    -outfmt 5 
+
+For those of you that are still using the legacy BLAST (_i.e. blastall_), use this argument:
+
+    -m 7
+
+And for those of you that are using [PLAST](http://plast.inria.fr/), use this argument:
+
+    -m 4
