@@ -12,7 +12,7 @@ We invite all users to start working with that "jar" file, as explained in the n
 
 ## Requirements
 
-Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.7 (or above) from Oracle. 
+Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8 (or above) from Oracle. 
 
 As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windows systems.
 
@@ -22,7 +22,7 @@ As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windo
 
 After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
 
-    java -jar blastviewer-5.0.0.jar
+    java -jar blastviewer-5.3.0.jar
 
 Windows, Mac OSX systems: you can also double click on the "jar" file to start the software.
 
