@@ -2,7 +2,7 @@
 
 The most easy way to use BlastViewer Tool consists in downloading an official release. It is made of a single Java binary archive file:
 
-    blastviewer-x.y.z.jar  (with 'x.y.z' being a release number, e.g. 5.0.0)
+    blastviewer-x.y.z.jar  (with 'x.y.z' being a release number, e.g. 5.3.0)
 
 It is available from this Github page: check [Releases](https://github.com/pgdurand/BlastViewer/releases) tab and download the latest release.
 
