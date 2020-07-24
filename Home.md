@@ -12,9 +12,9 @@ We invite all users to start working with that "jar" file, as explained in the n
 
 ## Requirements
 
-Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8 from Oracle. 
+Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8 from Oracle. Do not use JRE 1.9 or above: for now, the UI framework (jGAF) used by BlastViewer is not compatible with recent JREs... work is in progress to fix that!
 
-As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windows systems.
+As a result of using Java, BlastViewer is available for Linux, macOS and Windows systems.
 
 *Not tested with any other JVM providers but Oracle... so there is no guarantee that the software will work as expected if not using Oracle's JVM.*
 
