@@ -54,7 +54,7 @@ For instance, the following command starts BlastViewer with 256Mb of memory and 
 
 ## Use command-line arguments
 
-This release implements request from issue #3 .
+Starting with release 5.4.0, BlastViewer implements command-line arguments, as requested on issue #3.
 
 Simply run the following command to review command-line options of BlastViewer:
 
