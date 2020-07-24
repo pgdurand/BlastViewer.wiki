@@ -12,7 +12,7 @@ We invite all users to start working with that "jar" file, as explained in the n
 
 ## Requirements
 
-Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8 (or above) from Oracle. 
+Use a [Java Virtual Machine](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.8 from Oracle. 
 
 As a result of using Java, BlastViewer is available for Linux, Mac OSX and Windows systems.
 
@@ -51,3 +51,21 @@ BLAST XML file can be very huge. So, you could have to request the Java Virtual 
 For instance, the following command starts BlastViewer with 256Mb of memory and will allow the process to use up to 2G of memory:
 
     java -Xms256m -Xmx2G -jar blastviewer-5.0.0.jar
+
+## Use command-line arguments
+
+This release implements request from issue #3 .
+
+Simply run the following command to review command-line options of BlastViewer:
+
+`java -jar blastviewer-5.4.0.jar -h`
+
+Arguments enable to open BLAST results from either files, URLs or NCBI Blast server (using job RIDs).
+
+Examples:
+```
+java -jar blastviewer-5.4.0.jar -url "http://www.plealog.com/bv/blastp.xml" -url http://www.plealog.com/bv/p12253-refseq.xml
+java -jar blastviewer-5.4.0.jar -nrid HK740VV9016   (1)
+java -jar blastviewer-5.4.0.jar -in "../data/blastp.xml"
+```
+*(1) This example may not work anymore over time since NCBI jobs are stored on NCBI server with a time limit.*
