@@ -64,8 +64,17 @@ Arguments enable to open BLAST results from either files, URLs or NCBI Blast ser
 
 Examples:
 ```
-java -jar blastviewer-5.4.0.jar -url "http://www.plealog.com/bv/blastp.xml" -url http://www.plealog.com/bv/p12253-refseq.xml
-java -jar blastviewer-5.4.0.jar -nrid HK740VV9016   (1)
-java -jar blastviewer-5.4.0.jar -in "../data/blastp.xml"
+java -jar blastviewer-5.4.0.jar -url "http://www.plealog.com/bv/blastp.xml"   (1)
+java -jar blastviewer-5.4.0.jar -nrid HK740VV9016                             (2)
+java -jar blastviewer-5.4.0.jar -in "../data/blastp.xml"                      (1)
 ```
-*(1) This example may not work anymore over time since NCBI jobs are stored on NCBI server with a time limit.*
+Notes:
+* (1) Use of double quotes is not mandatory but highly recommanded.
+* (2) This example may not work anymore over time since NCBI jobs are stored on NCBI server with a time limit.
+
+Arguments `-in`, `-url` and `-nrid` can be used several times simultaneously on a same commad-line, e.g.:
+```
+java -jar blastviewer-5.4.0.jar -url "http://www.plealog.com/bv/blastp.xml" -url "http://www.plealog.com/bv/p12253-refseq.xml"
+```
+Arguments `-in`, `-url` and `-nrid` are mutually exclusive, i.e. you cannot mix them in a same command-line.
+ 
