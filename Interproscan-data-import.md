@@ -53,3 +53,7 @@ From the "Query/hit table" panel, select a row displaying a query annotated with
 You will get a dedicated viewer mapping IPRscan predictions on the query sequence:
 
 [[https://github.com/pgdurand/BlastViewer/blob/master/doc/iprscan_predictions_viewer.png]]
+
+## Link to data provider web sites
+
+It is worth noting that the Feature table Viewer (see previous screenshot) displays a little Earth icon next to each domains: click on that icon to get full details directly on data provider web sites.
