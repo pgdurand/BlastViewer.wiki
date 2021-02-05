@@ -80,4 +80,4 @@ Arguments `-in`, `-url` and `-nrid` are mutually exclusive, i.e. you cannot mix 
  
 ## Loading Interproscan data files
 
-[More here](https://github.com/pgdurand/BlastViewer/wiki/Interproscan-data-import).
+Starting with BLAST Viewer release 5.5.0, it is possible to import data files produced by Interposcan. [More here](https://github.com/pgdurand/BlastViewer/wiki/Interproscan-data-import).
