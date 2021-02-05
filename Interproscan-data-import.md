@@ -2,6 +2,12 @@
 
 Starting with BLAST Viewer release 5.5.0, it is possible to import XML or GFF3 data files produced by Interposcan.
 
+## Memory (RAM) issue
+
+Importing large amount of BLAST and Interproscan result files may require large amount of RAM. 
+
+So, you should have to start BlastViewer with appropriate RAM allocation through the use of the Java command line. [More here](https://github.com/pgdurand/BlastViewer/wiki#memory-ram-issues).
+
 ## How to import IPRscan data files?
 
 First of all, import BLAST results into BLAST Viewer:
