@@ -78,3 +78,6 @@ java -jar blastviewer-5.4.0.jar -url "http://www.plealog.com/bv/blastp.xml" -url
 ```
 Arguments `-in`, `-url` and `-nrid` are mutually exclusive, i.e. you cannot mix them in a same command-line.
  
+## Loading Interproscan data files
+
+[More here](https://github.com/pgdurand/BlastViewer/wiki/Interproscan-data-import).
