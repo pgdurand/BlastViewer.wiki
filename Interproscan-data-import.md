@@ -35,3 +35,21 @@ By switching again to the "Query/hit table" panel, one can see that "Query class
 [[https://github.com/pgdurand/BlastViewer/blob/master/doc/iprscan_xml_import.png]]
 
 Using "Classifications" button (bottom right of the Query/hit table), you can control types of classification displayed in that table.
+
+## GFF3 or XML Interproscan data files?
+
+GFF3 data import feature was added first in BLAST Viewer. However, there is a bad issue with that format: GO and IPR description fields are not reported.
+
+So, XML IPRscan data format should be the prefered one since it contains more information that GFF3.
+
+## Review IPRscan predictions with details
+
+BLAST Viewer let you review the details of Inteproscan predictions as follows.
+
+From the "Query/hit table" panel, select a row displaying a query annotated with some classifications, then click on "View IPRscan" button:
+
+[[https://github.com/pgdurand/BlastViewer/blob/master/doc/iprscan_details.png]]
+
+You will get a dedicated viewer mapping IPRscan predictions on the query sequence:
+
+[[https://github.com/pgdurand/BlastViewer/blob/master/doc/iprscan_predictions_viewer.png]]
