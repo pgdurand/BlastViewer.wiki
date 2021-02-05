@@ -2,7 +2,7 @@
 
 The most easy way to use BlastViewer Tool consists in downloading an official release. It is made of a single Java binary archive file:
 
-    blastviewer-x.y.z.jar  (with 'x.y.z' being a release number, e.g. 5.3.0)
+    blastviewer-x.y.z.jar  (with 'x.y.z' being a release number, e.g. 5.5.0)
 
 It is available from this Github page: check [Releases](https://github.com/pgdurand/BlastViewer/releases) tab and download the latest release.
 
@@ -22,7 +22,7 @@ As a result of using Java, BlastViewer is available for Linux, macOS and Windows
 
 After retrieving an official release of the BlastViewer software (see [here](https://github.com/pgdurand/BlastViewer/releases)), you can start it quite easily from a Terminal (Linux, Mac OSX and Windows):
 
-    java -jar blastviewer-5.3.0.jar
+    java -jar blastviewer-5.5.0.jar
 
 Windows, Mac OSX systems: you can also double click on the "jar" file to start the software.
 
@@ -48,9 +48,9 @@ You can find sample BLAST XML files in the BlastViewer project, [here](https://g
 
 BLAST XML file can be very huge. So, you could have to request the Java Virtual Machine to play with more memory using well known JVM arguments: -Xmx and -Xms.
 
-For instance, the following command starts BlastViewer with 256Mb of memory and will allow the process to use up to 2G of memory:
+For instance, the following command line starts BlastViewer with 256Mb of memory and will allow the process to use up to 4G of memory:
 
-    java -Xms256m -Xmx2G -jar blastviewer-5.0.0.jar
+    java -Xms256m -Xmx4G -jar blastviewer-5.5.0.jar
 
 ## Use command-line arguments
 
